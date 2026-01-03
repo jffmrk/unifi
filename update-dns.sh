@@ -32,5 +32,5 @@ then
     TIMESTAMP=$(date +%Y%m%d%H%M%S)
     cp ${DDNS_CONF} ${BACKUP_DDNS_CONF}.last
     cp ${DDNS_CONF} ${BACKUP_DDNS_CONF}.${TIMESTAMP}
-    echo "DDNS config changed" >> ${LOG}
+    echo "🔴 DDNS config changed" >> ${LOG}
 fi
